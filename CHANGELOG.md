@@ -17,6 +17,8 @@
 - Keep the selection handles aligned with a card from the start of a drag.
 - Preview line and border thickness while dragging the slider. This covers arrow labels, text, cards, shapes, notes, attachments and frames. Releasing the slider saves one undoable action.
 
+- Keep the comment thread colour swatch round instead of an oval.
+
 ## 0.3.2 - 2026-10-10
 
 - Remove the deprecated, no-op Range.detach call from vector text measurement. Preserve glyph positioning, text styles and export cancellation while supporting hosts without the legacy method.
